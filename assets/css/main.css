@@ -1851,7 +1851,7 @@ input, select, textarea {
 		display: block;
 		border: 0;
 		outline: 0;
-		background: #fff;
+		background: #D8D0E7;
 		background: rgba(255, 255, 255, 0.75);
 		width: 100%;
 		border-radius: 0.35em;
@@ -2252,7 +2252,7 @@ input, select, textarea {
 			}
 
 			#main > section.two {
-				background-color: #f5fafa;
+				background-color: #D8D0E7;
 			}
 
 			#main > section.three {
@@ -2260,7 +2260,7 @@ input, select, textarea {
 			}
 
 			#main > section.four {
-				background-color: #e8edec;
+				background-color: #D8D0E7;
 			}
 
 /* Wide */
